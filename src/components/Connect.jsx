@@ -49,8 +49,9 @@ export default function Connect() {
       </div>
 
       <div className="w-full border-y border-zinc-800 md:mt-12 mt-4 flex text-[1em]">
-        <span className="flex-1 md:text-[1em] text-[0.55em] text-center py-[1em] border-r border-zinc-800">©2026 Angel Web Creations</span>
+        <span className="flex-1 md:text-[1em] text-[0.55em] text-center py-[1em] border-r border-zinc-800">©2026 · Built by Angel Web Creations</span>
         <a href={`mailto:${EMAIL}`} className="md:flex-1 flex-[1.2] md:text-[1em] text-[0.55em] text-center py-[1em] border-r border-zinc-800 hover:text-base transition-colors">{EMAIL}</a>
+        <a href="https://angel-web-creations.vercel.app" target="_blank" rel="noopener noreferrer" className="flex-1 md:text-[1em] text-[0.55em] text-center py-[1em] border-r border-zinc-800 hover:text-base transition-colors">Check out main website too ↗</a>
         <span className="flex-1 flex items-center justify-center gap-4 md:gap-6">
           <a href={`tel:${PHONE}`} className="md:text-[1em] text-[0.65em] text-center py-[1em] hover:text-base transition-colors">{PHONE}</a>
           <a href="https://wa.me/919643388118" target="_blank" rel="noopener noreferrer" aria-label="Chat with Angel Web Creations on WhatsApp" className="md:text-[1em] text-[0.65em] text-center py-[1em] hover:text-base transition-colors">WhatsApp ↗</a>
