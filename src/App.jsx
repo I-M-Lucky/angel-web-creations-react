@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Loader from "./components/Loader";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -19,9 +19,20 @@ export default function App() {
     return () => window.removeEventListener("resize", onResize);
   }, []);
 
-  const [loaded, setLoaded] = useState(false);
-  if (!loaded) return <Loader onComplete={() => setLoaded(true)} />;
+  const [revealed, setRevealed] = useState(false); // page mounts as the curtain starts opening
+  const [done, setDone] = useState(false);          // loader unmounts once the curtain is gone
+  const reveal = useCallback(() => setRevealed(true), []);
+  const finish = useCallback(() => setDone(true), []);
 
+  return (
+    <>
+      {!done && <Loader onReveal={reveal} onDone={finish} />}
+      {revealed && <Page />}
+    </>
+  );
+}
+
+function Page() {
   return (
     <div className="min-h-screen bg-[#0D0D0D] text-white select-none overflow-hidden">
       <div className="noiseoverlay fixed z-[999] h-screen w-full bg-[url('/svg/noiseoverlay.svg')] bg-cover bg-center pointer-events-none opacity-50" />
