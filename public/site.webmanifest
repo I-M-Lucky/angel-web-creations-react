@@ -1,0 +1,10 @@
+{
+  "name": "Angel Web Creations",
+  "short_name": "Angel Web",
+  "description": "Web studio building SEO websites, full stack web apps, browser extensions and 3D experiences.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#0D0D0D",
+  "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}
